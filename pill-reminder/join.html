@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Join on Pill Reminder</title>
+<style>body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#FAF7F2;color:#1F2A28;text-align:center;padding:48px 20px;line-height:1.5}
+h1{color:#0D6B5C}.code{font-size:40px;font-weight:800;letter-spacing:8px;background:#fff;border:2px dashed #0D6B5C;border-radius:16px;display:inline-block;padding:12px 24px;margin:16px 0}
+a.btn{display:inline-block;background:#0D6B5C;color:#fff;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:14px;margin:6px}</style></head>
+<body><h1>You're invited</h1>
+<p>Someone in your family wants you to get a heads-up if they miss a dose.</p>
+<p>1. Install Pill Reminder<br>2. Tap <strong>I have a family invite code</strong> and enter:</p>
+<div class="code" id="c">——————</div>
+<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.askpoint.pillreminder">Get it on Google Play</a>
+<!-- App Store button: shown only once the iPhone app is live. Set APP_STORE_ID to the numeric id. -->
+<a class="btn" id="ios" hidden href="#">Download on the App Store</a></p>
+<script>var c=new URLSearchParams(location.search).get('code');if(c){document.getElementById('c').textContent=c.toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6);}
+var APP_STORE_ID='';if(/^\d+$/.test(APP_STORE_ID)){var a=document.getElementById('ios');a.href='https://apps.apple.com/app/id'+APP_STORE_ID;a.hidden=false;}</script>
+</body></html>
