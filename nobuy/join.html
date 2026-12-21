@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Join a No-Buy challenge on NoBuy</title>
+<meta name="description" content="A friend invited you to a No-Buy challenge on NoBuy: No Spend Tracker. Enter their buddy code to unlock 7 days of Pro.">
+<style>
+body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#FBF7EE;color:#1B2421;text-align:center;padding:40px 20px 64px;line-height:1.55;margin:0}
+.card{max-width:520px;margin:0 auto;background:#fff;border:1px solid #DDD5C4;border-radius:28px;padding:32px 24px;box-shadow:0 16px 40px rgba(11,110,79,.10)}
+.logo{width:84px;height:84px;border-radius:22px;margin:0 auto 12px;display:block}
+h1{color:#0B6E4F;font-size:30px;margin:8px 0}
+.code{font-size:40px;font-weight:800;letter-spacing:10px;background:#F4EEE1;border:2px dashed #0B6E4F;border-radius:16px;display:inline-block;padding:12px 20px 12px 30px;margin:14px 0;color:#0B6E4F}
+ol{text-align:left;display:inline-block;margin:8px auto 16px;padding-left:22px}
+a.btn{display:inline-block;background:#0B6E4F;color:#fff;text-decoration:none;font-weight:700;padding:15px 28px;border-radius:14px;margin:6px;font-size:18px}
+.muted{color:#5C6B64;font-size:14px}
+.perks{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:14px 0}
+.perks span{background:#DDF1E5;color:#0B6E4F;border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px}
+</style></head><body>
+<div class="card">
+<img class="logo" src="icon_512.png" alt="NoBuy app icon" onerror="this.style.display='none'">
+<h1>You're invited to a No-Buy challenge! 💪</h1>
+<p>A friend is using <strong>NoBuy: No Spend Tracker</strong> to skip impulse buys and grow a Savings Vault, and wants you as their accountability buddy.</p>
+<div class="perks"><span>🔥 No-Spend streaks</span><span>🧾 Anti-Receipt cards</span><span>⏳ Cooldown Vault</span></div>
+<p>Your buddy code:</p>
+<div class="code" id="c">——————</div>
+<ol>
+<li>Install <strong>NoBuy: No Spend Tracker</strong> from Google Play.</li>
+<li>Open <strong>Settings → Accountability Buddy</strong>.</li>
+<li>Tap <strong>Have a buddy's code?</strong> and enter the code above to unlock a <strong>7-day Pro preview</strong>.</li>
+</ol>
+<p><a class="btn" href="https://play.google.com/store/apps/details?id=com.askpoint.nobuy">Get NoBuy on Google Play</a></p>
+<p class="muted"><a href="privacy.html">Privacy Policy</a> · Inovasys Innovations / AskPoint Apps</p>
+</div>
+<script>var c=new URLSearchParams(location.search).get('code');if(c){document.getElementById('c').textContent=c.toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,6);}</script>
+</body></html>
